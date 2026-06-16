@@ -1,0 +1,17 @@
+{
+  "name": "flexai-telegram-bot",
+  "version": "1.0.0",
+  "description": "FlexAI Pro Telegram Bot — AI chat, IELTS, DTM",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "node-telegram-bot-api": "^0.66.0",
+    "express": "^4.19.2",
+    "node-fetch": "^2.7.0"
+  }
+}
